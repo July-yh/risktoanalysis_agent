@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/.idea/
+/outputs/
+/docs/archive/
+/files/DATA/
+/model_assets/
+/modeling/Beijing.xlsx
+/modeling/patent_msab_local_rf/
+*.joblib
+*.log
